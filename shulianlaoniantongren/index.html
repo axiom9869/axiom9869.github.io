@@ -1,0 +1,1003 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>书连老年同人小说_银发同人创作与阅读_老年同人文学社区</title>
+<meta name="description" content="书连老年同人小说是为银发读者与创作者打造的线上同人文学社区，提供老年同人小说阅读、写作投稿、长评互动与朗读陪伴，连接跨代共鸣的故事世界。">
+<meta name="keywords" content="书连老年同人小说,银发同人创作,老年同人文学社区,老年同人小说阅读,长评互动">
+<meta name="author" content="书连老年同人小说">
+<meta property="og:title" content="书连老年同人小说_银发同人创作与阅读_老年同人文学社区">
+<meta property="og:description" content="面向银发读者的同人文学社区，阅读、写作、长评与朗读陪伴，让每一段人生经验成为故事的一部分。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --primary:#2f6f6b;
+  --primary-dark:#1f4e4b;
+  --primary-light:#e3f0ee;
+  --accent:#c2763f;
+  --accent-light:#f8eadf;
+  --ink:#232f33;
+  --ink-soft:#4a5a5f;
+  --paper:#f6f9f8;
+  --card:#ffffff;
+  --line:#d7e3e1;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,78,75,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",Georgia,"Times New Roman",serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:clamp(15px,1.05rem,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.5px;}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);}
+h2{font-size:clamp(1.35rem,2.8vw,1.95rem);color:var(--primary-dark);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);color:var(--ink);}
+p{margin:0 0 1em;}
+ul{margin:0;padding-left:1.15em;}
+.wrap{width:min(1160px,92%);margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,249,248,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:clamp(1.05rem,2vw,1.35rem);
+  font-weight:700;color:var(--primary-dark);letter-spacing:1px;
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;flex:0 0 auto;border-radius:9px;
+  background:linear-gradient(135deg,var(--primary),#4f9a94);
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;
+  box-shadow:var(--shadow);
+}
+.nav-toggle{
+  display:none;background:var(--primary-light);border:1px solid var(--line);
+  color:var(--primary-dark);font-size:1.35rem;line-height:1;
+  width:2.6rem;height:2.4rem;border-radius:10px;cursor:pointer;
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:.15rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;
+  font-size:.95rem;color:var(--ink-soft);font-weight:600;transition:.25s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--primary-light);color:var(--primary-dark);}
+.main-nav a.active{background:var(--primary);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -8%,rgba(194,118,63,.15),transparent 60%),
+    linear-gradient(160deg,#eff6f5 0%,#f8fbfa 55%,#f3ece4 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;
+  padding:clamp(2.2rem,5vw,4rem) 0;
+}
+.hero-tag{
+  display:inline-block;background:var(--accent-light);color:#8f5220;
+  padding:.25rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;
+  letter-spacing:1px;margin-bottom:1rem;
+}
+.hero h1 span{color:var(--primary);}
+.hero-lead{font-size:1.05rem;color:var(--ink-soft);max-width:38em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(47,111,107,.28);}
+.btn-primary:hover{background:var(--primary-dark);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--primary);transform:translateY(-2px);}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(31,78,75,.20);
+  border:6px solid #fff;background:#fff;
+}
+.hero-figure figcaption{
+  font-size:.82rem;color:var(--ink-soft);padding:.55rem .9rem;background:#fff;
+  text-align:center;border-top:1px solid var(--line);
+}
+.hero-stats{
+  display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem;
+  padding-top:1.2rem;border-top:1px dashed var(--line);
+}
+.stat b{display:block;font-size:1.35rem;color:var(--primary);line-height:1.2;}
+.stat span{font-size:.85rem;color:var(--ink-soft);}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{max-width:46rem;margin-bottom:1.8rem;}
+.section-head p{color:var(--ink-soft);}
+.eyebrow{
+  color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:2px;
+  text-transform:uppercase;margin-bottom:.4rem;display:block;
+}
+.alt-bg{background:linear-gradient(180deg,#eaf3f1,#f6f9f8);border-block:1px solid var(--line);}
+.alt-warm{background:linear-gradient(180deg,#fbf4ee,#f8fbfa);border-block:1px solid var(--line);}
+
+/* cards grid */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:0 18px 36px rgba(31,78,75,.16);border-color:#b9d5d1;}
+.card .icon{
+  width:2.6rem;height:2.6rem;border-radius:11px;display:grid;place-items:center;
+  background:var(--primary-light);color:var(--primary-dark);font-size:1.2rem;margin-bottom:.8rem;
+}
+.card h3{margin-bottom:.4rem;}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:0;}
+.card .meta{margin-top:1rem;font-size:.82rem;color:#7d8c90;}
+
+/* featured stories */
+.story-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem;}
+.story{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;transition:.3s;
+}
+.story:hover{transform:translateY(-5px);box-shadow:0 20px 40px rgba(31,78,75,.15);}
+.story img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.story-body{padding:1.1rem 1.2rem 1.2rem;flex:1;display:flex;flex-direction:column;}
+.story-body h3{margin-bottom:.35rem;font-size:1.1rem;}
+.story-body p{font-size:.93rem;color:var(--ink-soft);flex:1;}
+.chips{display:flex;gap:.4rem;flex-wrap:wrap;margin:.2rem 0 .8rem;}
+.chip{
+  background:var(--primary-light);color:var(--primary-dark);font-size:.75rem;
+  padding:.18rem .6rem;border-radius:999px;font-weight:600;
+}
+.story-actions{display:flex;gap:.5rem;align-items:center;margin-top:.2rem;flex-wrap:wrap;}
+.mini-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.34rem .85rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  font-family:inherit;transition:.22s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--primary);color:var(--primary-dark);background:var(--primary-light);}
+.mini-btn.on{background:var(--accent);border-color:var(--accent);color:#fff;}
+.mini-btn.saved{background:var(--primary);border-color:var(--primary);color:#fff;}
+
+/* filter */
+.toolbar{
+  display:flex;gap:.9rem;flex-wrap:wrap;align-items:center;justify-content:space-between;
+  margin-bottom:1.4rem;
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 270px;max-width:420px;}
+.search-box input{
+  flex:1;padding:.6rem .9rem;border-radius:10px;border:1px solid var(--line);
+  background:#fff;font-family:inherit;font-size:.95rem;color:var(--ink);
+}
+.filter-tags{display:flex;gap:.5rem;flex-wrap:wrap;}
+.tag-btn{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);cursor:pointer;font-size:.86rem;font-family:inherit;
+  transition:.22s;font-weight:600;
+}
+.tag-btn:hover{border-color:var(--primary);color:var(--primary-dark);}
+.tag-btn.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+.article-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;}
+.article-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;box-shadow:var(--shadow);transition:.28s;
+}
+.article-card:hover{transform:translateY(-4px);border-color:#b9d5d1;}
+.article-card h3{font-size:1.03rem;margin-bottom:.4rem;}
+.article-card .desc{font-size:.9rem;color:var(--ink-soft);}
+.article-card .foot{display:flex;justify-content:space-between;align-items:center;margin-top:.9rem;font-size:.8rem;color:#7d8c90;}
+.empty-note{
+  grid-column:1/-1;text-align:center;padding:2rem;color:var(--ink-soft);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* quote band */
+.quote-band{
+  background:linear-gradient(120deg,var(--primary-dark),var(--primary));
+  color:#eaf6f4;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  box-shadow:0 22px 46px rgba(31,78,75,.28);
+}
+.quote-band h2{color:#fff;}
+.quote-band p{color:#cfe8e5;}
+.quote-band blockquote{
+  margin:1.2rem 0 0;padding-left:1.1rem;border-left:3px solid var(--accent);
+  font-style:italic;color:#eaf6f4;
+}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.2rem;counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;position:relative;box-shadow:var(--shadow);transition:.28s;
+}
+.step:hover{transform:translateY(-5px);}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  display:block;font-size:1.6rem;font-weight:700;color:var(--accent);
+  opacity:.85;line-height:1;margin-bottom:.5rem;
+}
+.step h3{font-size:1.02rem;}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:820px;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:border-color .25s;
+}
+.faq-item.open{border-color:var(--primary);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-family:inherit;
+}
+.faq-q:hover{color:var(--primary-dark);}
+.faq-q .sym{color:var(--accent);font-size:1.25rem;transition:transform .25s;flex:0 0 auto;}
+.faq-item.open .sym{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;color:var(--ink-soft);font-size:.94rem;}
+
+/* media/figure */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.split figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:5px solid #fff;}
+.split figure img{width:100%;}
+
+/* footer */
+.site-footer{
+  background:#1c3d3b;color:#c8dedb;padding:clamp(2rem,4vw,3rem) 0 1.2rem;
+  margin-top:0;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer p,.site-footer li{font-size:.88rem;color:#a9c6c3;}
+.site-footer ul{list-style:none;padding:0;}
+.site-footer li{margin-bottom:.45rem;}
+.site-footer a{color:#cde4e1;}
+.site-footer a:hover{color:#f3c79f;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#95b5b2;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;cursor:pointer;font-size:1.15rem;
+  box-shadow:0 10px 24px rgba(31,78,75,.32);opacity:0;pointer-events:none;transition:.3s;
+  z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--primary-dark);transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.24);opacity:0;pointer-events:none;
+  transition:.3s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,40,38,.55);display:none;
+  place-items:center;z-index:100;padding:1.2rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:18px;padding:1.6rem;max-width:480px;width:100%;
+  box-shadow:0 30px 60px rgba(0,0,0,.3);animation:pop .28s ease;
+}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97);}to{opacity:1;transform:none;}}
+.modal h3{color:var(--primary-dark);}
+.modal p{font-size:.93rem;color:var(--ink-soft);}
+.modal label{display:block;font-size:.85rem;color:var(--ink-soft);margin:.7rem 0 .25rem;font-weight:600;}
+.modal input,.modal textarea{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:9px;
+  font-family:inherit;font-size:.92rem;
+}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1.2rem;}
+
+/* responsive */
+@media (max-width:1024px){
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero-grid{gap:1.6rem;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--paper);
+    border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(31,78,75,.12);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  .main-nav.open{max-height:340px;}
+  .main-nav ul{flex-direction:column;padding:.5rem 4%;}
+  .main-nav a{padding:.7rem .8rem;}
+  .hero-grid{grid-template-columns:1fr;padding:1.8rem 0 2.4rem;}
+  .hero-figure{order:-1;}
+  .split{grid-template-columns:1fr;}
+  .toolbar{flex-direction:column;align-items:stretch;}
+  .search-box{max-width:none;}
+  .footer-grid{grid-template-columns:1fr;gap:1.2rem;}
+  .hero-stats{gap:1.1rem;}
+}
+@media (max-width:480px){
+  .btn{padding:.65rem 1.15rem;font-size:.9rem;}
+  .story-list,.article-grid{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top" aria-label="书连老年同人小说 首页">
+      <span class="logo-mark" aria-hidden="true">书</span>书连老年同人小说
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">社区概况</a></li>
+        <li><a href="#stories">精选书列</a></li>
+        <li><a href="#library">作品书库</a></li>
+        <li><a href="#process">创作路径</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">银发同人文学社区</span>
+        <h1 id="heroTitle">书连老年同人小说，让<span>人生后半程</span>的故事被认真书写</h1>
+        <p class="hero-lead">
+          书连老年同人小说是一个专注中老年读者的同人文学社区。我们把熟悉的旧角色、旧时代与旧记忆放进新的叙事里，让经历过岁月的人在阅读中找到回声，在写作里续写未说完的话。这里的每一篇老年同人小说，都不追求喧闹的点击，而是希望被慢慢读完。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入作品书库</a>
+          <a class="btn btn-ghost" href="#join">投稿与加入</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1.2万+</b><span>篇在架同人作品</span></div>
+          <div class="stat"><b>6.4万</b><span>注册银发读者</span></div>
+          <div class="stat"><b>380+</b><span>长期驻站作者</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="银发读者在安静的书桌前阅读老年同人小说手稿" loading="lazy" width="900" height="600">
+        <figcaption>书连老年同人小说 · 阅读与手写并行的日常</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 社区概况 -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Community</span>
+        <h2 id="aboutTitle">一个为中老年读者与写作者准备的同人文学社区</h2>
+        <p>在银发同人创作这件事上，我们更在意作品是否被耐心对待。书连老年同人小说的界面字号可放大、操作层级简洁、朗读陪伴随时可开，让阅读不必迁就视力与手指。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true">✦</div>
+          <h3>为银发读者设计的阅读节奏</h3>
+          <p>每篇作品提供分段标注、章节进度记忆与字体放大，阅读老年同人小说时不必反复寻找上次停下的位置，长篇也可一次读完一章。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">✎</div>
+          <h3>低门槛的写作工具</h3>
+          <p>投稿页只保留标题、正文、标签三项必填，支持语音转写与本地草稿保存，第一次写同人小说的人也能顺着提示完成发布。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">♪</div>
+          <h3>可选的朗读陪伴</h3>
+          <p>三档语速、逐句高亮，适合在散步或做家务时听银发同人创作成果，让故事跟随生活节奏，而不是让生活迁就屏幕。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◉</div>
+          <h3>长评文化，而非刷量</h3>
+          <p>我们弱化热度榜，突出千字长评与作者回信，鼓励读者把被触动的段落抄下来，与写作者形成真正的老年同人文学社区互动。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选书列 -->
+  <section id="stories" class="alt-bg" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Featured</span>
+        <h2 id="storiesTitle">编辑年度推荐：六类值得慢读的银发同人作品</h2>
+        <p>以下书列由社区编辑与读者共评产生，涵盖怀旧、家庭、历史回望与跨代共鸣四种方向。点赞与收藏会即时反馈，方便你先收藏再慢慢读。</p>
+      </div>
+      <div class="story-list" id="storyList">
+
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=800&q=70" alt="书架上排列的旧书与一台老式台灯" loading="lazy" width="800" height="450">
+          <div class="story-body">
+            <div class="chips"><span class="chip">怀旧</span><span class="chip">长篇</span></div>
+            <h3>《旧站台上的第十把椅子》</h3>
+            <p>把一位老船长放回他年轻时的列车故事里。作者用二十三章交代他如何面对告别，也交代了老年同人小说为何最适合说“不完整”的往事。</p>
+            <div class="story-actions">
+              <button class="mini-btn like-btn" data-count="126" aria-pressed="false">♡ <span>126</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70" alt="图书馆长桌与暖色灯光下的翻书场景" loading="lazy" width="800" height="450">
+          <div class="story-body">
+            <div class="chips"><span class="chip">家庭</span><span class="chip">中篇</span></div>
+            <h3>《母亲的第二封信》</h3>
+            <p>写一位从未学会表达的母亲，在故事里终于说完想说的话。书连老年同人小说把这类题材称作“补笔”，是为银发同人创作留出的位置。</p>
+            <div class="story-actions">
+              <button class="mini-btn like-btn" data-count="208" aria-pressed="false">♡ <span>208</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70" alt="窗边阅读的老年读者与摊开的书页" loading="lazy" width="800" height="450">
+          <div class="story-body">
+            <div class="chips"><span class="chip">历史回望</span><span class="chip">短篇集</span></div>
+            <h3>《车间里的第三次点名》</h3>
+            <p>以十二个短篇重走一座工厂的四十年。老年同人文学社区的读者评价说，读完才明白记忆不是用来怀旧，而是用来对照今天。</p>
+            <div class="story-actions">
+              <button class="mini-btn like-btn" data-count="94" aria-pressed="false">♡ <span>94</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=70" alt="成排书籍与木质书架构成的阅读空间" loading="lazy" width="800" height="450">
+          <div class="story-body">
+            <div class="chips"><span class="chip">跨代共鸣</span><span class="chip">连载</span></div>
+            <h3>《外公的收音机与我》</h3>
+            <p>一位年轻人以孙辈视角补写外公的往事，两代人在同一部作品里轮流讲述。它展示了银发同人创作最动人的一面：交接，而不是复制。</p>
+            <div class="story-actions">
+              <button class="mini-btn like-btn" data-count="171" aria-pressed="false">♡ <span>171</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1526243741027-444d633d7365?auto=format&fit=crop&w=800&q=70" alt="冬日窗台上的热茶与手写书稿" loading="lazy" width="800" height="450">
+          <div class="story-body">
+            <div class="chips"><span class="chip">生活流</span><span class="chip">短篇</span></div>
+            <h3>《阳台上的第七次日落》</h3>
+            <p>写两位邻居隔着阳台聊了十年天。没有大起伏，却把老年同人小说里的“陪伴”写得具体：知道对方几点烧水，几点开灯。</p>
+            <div class="story-actions">
+              <button class="mini-btn like-btn" data-count="67" aria-pressed="false">♡ <span>67</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1455885666463-2f89ed0d2d7f?auto=format&fit=crop&w=800&q=70" alt="夜晚书桌上的笔与灯光，象征持续写作" loading="lazy" width="800" height="450">
+          <div class="story-body">
+            <div class="chips"><span class="chip">银发同人创作</span><span class="chip">长篇</span></div>
+            <h3>《医生说的那句“再等等”》</h3>
+            <p>一位退休教师把诊室外的等待写成故事。作者说，写下来之后才敢回头读。这篇作品长期位列老年同人小说阅读榜的前列。</p>
+            <div class="story-actions">
+              <button class="mini-btn like-btn" data-count="143" aria-pressed="false">♡ <span>143</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品书库 + 搜索筛选 -->
+  <section id="library" aria-labelledby="libraryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Library</span>
+        <h2 id="libraryTitle">作品书库：按关键词与标签检索老年同人小说</h2>
+        <p>输入标题、作者或情节关键词即可筛选，也可用标签快速切换。搜索结果会即时更新，若无匹配会给出提示。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索作品</label>
+          <input id="searchInput" type="search" placeholder="搜索标题、作者或情节关键词……" autocomplete="off">
+        </div>
+        <div class="filter-tags" role="group" aria-label="标签筛选">
+          <button class="tag-btn active" data-tag="all">全部</button>
+          <button class="tag-btn" data-tag="怀旧">怀旧</button>
+          <button class="tag-btn" data-tag="家庭">家庭</button>
+          <button class="tag-btn" data-tag="历史">历史</button>
+          <button class="tag-btn" data-tag="跨代">跨代</button>
+          <button class="tag-btn" data-tag="生活">生活</button>
+        </div>
+      </div>
+
+      <div class="article-grid" id="articleGrid">
+        <article class="article-card" data-tag="怀旧" data-keywords="旧站台 船长 列车 告别">
+          <h3>旧站台上的第十把椅子</h3>
+          <p class="desc">作者：周闻溪 · 二十三章 · 完结<br>以列车站台为学生时代的原点，写一个老人如何与旧友重逢又告别。老年同人小说的怀旧分支代表作。</p>
+          <div class="foot"><span>更新于 2026-11-18</span><span>2.1万字</span></div>
+        </article>
+        <article class="article-card" data-tag="家庭" data-keywords="母亲 信 补笔 表达">
+          <h3>母亲的第二封信</h3>
+          <p class="desc">作者：沈念安 · 中篇 · 完结<br>把未曾说出口的话写进同人故事的缝隙里，是银发同人创作里最常被讨论的“补笔”手法。</p>
+          <div class="foot"><span>更新于 2026-11-02</span><span>1.4万字</span></div>
+        </article>
+        <article class="article-card" data-tag="历史" data-keywords="车间 点名 工厂 年代">
+          <h3>车间里的第三次点名</h3>
+          <p class="desc">作者：方致和 · 短篇集 · 完结<br>十二个短篇串起一座工厂四十年，老年同人文学社区的编辑推荐为“最值得抄下来的一页”。</p>
+          <div class="foot"><span>更新于 2026-10-27</span><span>3.6万字</span></div>
+        </article>
+        <article class="article-card" data-tag="跨代" data-keywords="外公 收音机 孙辈 讲述">
+          <h3>外公的收音机与我</h3>
+          <p class="desc">作者：林知岁 · 连载 · 每周三更新<br>孙辈与外公轮流讲述同一段往事，展示银发同人创作中的跨代协作写法。</p>
+          <div class="foot"><span>更新于 2026-11-30</span><span>5.8万字</span></div>
+        </article>
+        <article class="article-card" data-tag="生活" data-keywords="阳台 邻居 日落 陪伴">
+          <h3>阳台上的第七次日落</h3>
+          <p class="desc">作者：叶适 · 短篇 · 完结<br>十年邻里日常，写的是老年同人小说里最朴素的陪伴感，也写出了一个院子的四季。</p>
+          <div class="foot"><span>更新于 2026-09-14</span><span>7千字</span></div>
+        </article>
+        <article class="article-card" data-tag="怀旧" data-keywords="电影院 胶片 放映员 小镇">
+          <h3>放映员的最后一场</h3>
+          <p class="desc">作者：周闻溪 · 中篇 · 完结<br>老街电影院关门前夜，一位放映员讲了四十年积下来的观众故事，适合放在书连老年同人小说深夜书列。</p>
+          <div class="foot"><span>更新于 2026-11-09</span><span>1.9万字</span></div>
+        </article>
+        <article class="article-card" data-tag="家庭" data-keywords="父亲 血压计 医院 沉默">
+          <h3>父亲的血压计</h3>
+          <p class="desc">作者：沈念安 · 短篇 · 完结<br>用一个反复测量的动作写尽沉默的父子关系，是老年同人小说阅读中评论最多的一篇。</p>
+          <div class="foot"><span>更新于 2026-08-22</span><span>9千字</span></div>
+        </article>
+        <article class="article-card" data-tag="历史" data-keywords="知青 返城 书信 迁徙">
+          <h3>返城那年的雪</h3>
+          <p class="desc">作者：方致和 · 长篇 · 连载<br>以一摞未能寄出的信推进叙事，把个人迁徙写成一整代人的共同底色，属银发同人创作中少见的耐心写法。</p>
+          <div class="foot"><span>更新于 2026-11-25</span><span>6.2万字</span></div>
+        </article>
+        <article class="article-card" data-tag="生活" data-keywords="公园 晨练 老友 习惯">
+          <h3>公园北门的七点半</h3>
+          <p class="desc">作者：叶适 · 短篇集 · 完结<br>七个清晨、七位老友，写习惯如何成为老年人的友谊方式，也写书连老年同人小说里的“慢”。</p>
+          <div class="foot"><span>更新于 2026-07-30</span><span>1.1万字</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观点/编辑解读 -->
+  <section class="alt-warm" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=70" alt="摊开的书页与一支铅笔，记录老年同人小说的修改痕迹" loading="lazy" width="900" height="620">
+        </figure>
+        <div>
+          <span class="eyebrow">Insight</span>
+          <h2 id="insightTitle">为什么老年同人小说值得一个专门的社区</h2>
+          <p>同人写作本质上是“把熟悉的人物放进新的处境”。对中老年写作者来说，这层熟悉不是包袱，而是入口：他们知道一个人物在四十岁时如何沉默，也记得一句旧台词在当年意味着什么。银发同人创作把这种经验密度变成叙事优势。</p>
+          <p>书连老年同人小说希望在社区规则上给出三件事：一是长评优先，二是作者回信可见，三是作品不被流量模式催更。我们把“老年同人文学社区”理解成一种编辑立场——愿意为一句准确的细节停下来。</p>
+          <p>社区内部常用三种写作提示：先写一个具体的动作，再写一句没说出口的话，最后补上当时的天气与声音。这三条提示被驻站作者称为“补笔三问”，也是老年同人小说阅读体验中最容易产生共鸣的部分。</p>
+          <p>截至 2026 年 12 月，社区已整理出 42 个长期更新的书列，其中 17 个由读者自发维护。它们不靠算法推荐，而靠一封封读者来信被传下去。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作路径 -->
+  <section id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Process</span>
+        <h2 id="processTitle">从读者到写作者：四步完成一篇老年同人小说</h2>
+        <p>我们刻意把投稿流程压缩到四步，尽量不让人因技术问题停下来。每一步都可以只完成一半，草稿会自动保存七天。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>选一个你熟悉的人物</h3>
+          <p>不必是热门角色。社区最受欢迎的多是旧作里的配角，越是你记得清的，越容易写活。</p>
+        </article>
+        <article class="step">
+          <h3>写下第一个具体场景</h3>
+          <p>从天气、气味或一个动作开始，三句话交代地点与时间，让读者先站到那儿，再听故事。</p>
+        </article>
+        <article class="step">
+          <h3>用标签说明题材方向</h3>
+          <p>怀旧、家庭、历史、跨代、生活五类标签可多选，会直接决定这篇作品在书库中的检索归属。</p>
+        </article>
+        <article class="step">
+          <h3>发布并等待第一封长评</h3>
+          <p>社区编辑会在四十八小时内给出反馈，通过后进入银发同人创作推荐位，同步开放朗读版本。</p>
+        </article>
+      </div>
+
+      <div class="quote-band" style="margin-top:2.4rem;">
+        <h2>驻站作者说</h2>
+        <p>“我在书连老年同人小说写了三年，最像收获的不是点击数，是有位读者把她父亲的原话抄在了评论区。那一刻我知道，这篇不只是我的记忆了。”</p>
+        <blockquote>—— 方致和，《车间里的第三次点名》作者，2026 年 11 月作者信</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于书连老年同人小说的常见问答</h2>
+        <p>点击问题即可展开答案，答案以实际社区规则为准，如有调整会在站内公告栏更新。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">老年同人小说和普通同人写作有什么不同？<span class="sym" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>题材来源相同，差别在写作视角与阅读节奏。书连老年同人小说更强调时代细节、家庭关系与回忆性叙述，界面也为长时间阅读做了字号与对比度优化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">不会用电脑，可以用手机投稿吗？<span class="sym" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。投稿页在手机端只保留标题、正文、标签三项必填，支持语音转写。若更习惯口述，可先录音再逐段转成文字，社区志愿者提供一次免费整理协助。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品版权归谁？会被改写成别的形式吗？<span class="sym" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>作品著作权始终归作者。平台仅在作者授权范围内提供阅读、朗读与书列推荐；任何改编、影视或出版洽谈都会先取得书面同意。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">朗读陪伴功能从哪里开启？<span class="sym" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>在任意作品阅读页右上角找到“听”按钮即可开启，支持三档语速与逐句高亮，退出后会自动记住上次进度，下次进入可续读。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">评论总被人忽略怎么办？<span class="sym" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>社区把作者回信设为默认开启。若你写的是长评，编辑会优先推送到作者工作台；也可在评论末尾加上“希望回信”标签，系统会提醒作者查看。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入我们 -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Join</span>
+        <h2 id="joinTitle">投稿入口、志愿者计划与活动预告</h2>
+        <p>无论你只想读，还是想试着写第一篇，这里都有对应入口。点击下方按钮即可打开投稿表单，提交后我们会尽快回复。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true">✉</div>
+          <h3>线上投稿入口</h3>
+          <p>填写标题、正文与标签即可提交，草稿自动保存七天。编辑会在四十八小时内给出反馈，通过后进入老年同人小说书库。</p>
+          <p class="meta"><button class="mini-btn" id="openSubmit" style="margin-top:.4rem;">打开投稿表单</button></p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">☎</div>
+          <h3>朗读志愿者计划</h3>
+          <p>为视力不便的读者录制章节音频，每段控制在十分钟以内。志愿者可自选作品，录制完成后由编辑统一校对与上线。</p>
+          <button class="mini-btn copy-link">复制招募链接</button>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◎</div>
+          <h3>2026 冬季共读活动</h3>
+          <p>12 月 6 日至 12 月 27 日，社区开设“补笔月”共读，每周一公布三个写作提示，读者与作者在同一篇作品下接力留言。</p>
+          <p class="meta">活动地点：书连老年同人小说站内公告栏</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">☑</div>
+          <h3>读者反馈与举报</h3>
+          <p>发现错字、失效链接或不友善内容，可直接提交反馈。社区承诺四十八小时内处理并回告结果，保护每一位银发读者的阅读体验。</p>
+          <button class="mini-btn" id="openReport">提交反馈或举报</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>书连老年同人小说</h3>
+        <p>银发同人文学社区，专注老年同人小说阅读、银发同人创作与长评互动。我们把熟悉的人物放进新的处境，让经历成为故事的密度。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">社区概况</a></li>
+          <li><a href="#stories">精选书列</a></li>
+          <li><a href="#library">作品书库</a></li>
+          <li><a href="#process">创作路径</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读支持</h3>
+        <ul>
+          <li><a href="#library">字体放大与对比度</a></li>
+          <li><a href="#faq">朗读陪伴设置</a></li>
+          <li><a href="#join">书籍收藏管理</a></li>
+          <li><a href="#join">读者反馈与举报</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与公告</h3>
+        <ul>
+          <li>站内公告：2026-12-03</li>
+          <li>编辑工作台：周一至周五</li>
+          <li>咨询邮箱：hello@shulian-elder.example</li>
+          <li>志愿者报名：join@shulian-elder.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 书连老年同人小说 · 银发同人创作与老年同人文学社区</span>
+      <span>页面内容为品牌示意，最终以站内公告为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>填写后提交，编辑会在四十八小时内回复。草稿自动保存七天。</p>
+    <label for="subTitle">作品标题</label>
+    <input id="subTitle" type="text" placeholder="例如：旧站台上的第十把椅子">
+    <label for="subBody">正文（可先写一段）</label>
+    <textarea id="subBody" rows="4" placeholder="从天气、气味或一个动作开始写……"></textarea>
+    <div class="modal-actions">
+      <button class="mini-btn" data-close="submitModal">稍后再写</button>
+      <button class="mini-btn on" id="submitConfirm">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">提交反馈或举报</h3>
+    <p>请简述问题所在，社区会在四十八小时内处理并回告结果。</p>
+    <label for="reportText">问题描述</label>
+    <textarea id="reportText" rows="4" placeholder="例如：某章节链接无法打开……"></textarea>
+    <div class="modal-actions">
+      <button class="mini-btn" data-close="reportModal">取消</button>
+      <button class="mini-btn on" id="reportConfirm">提交</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "书连老年同人小说",
+  "url": "https://www.shulian-elder.example/",
+  "description": "书连老年同人小说是为银发读者与创作者打造的线上同人文学社区，提供老年同人小说阅读、写作投稿、长评互动与朗读陪伴。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "书连老年同人小说",
+    "description": "银发同人文学社区，专注老年同人小说与银发同人创作。"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    }
+  });
+
+  // 导航高亮
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120;
+    navLinks.forEach(function(a){
+      var id=a.getAttribute('href').slice(1);
+      var sec=document.getElementById(id);
+      if(sec && sec.offsetTop<=pos && sec.offsetTop+sec.offsetHeight>pos){
+        navLinks.forEach(function(x){x.classList.remove('active');});
+        a.classList.add('active');
+      }
+    });
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var base=parseInt(btn.dataset.count,10);
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      span.textContent=on?base+1:base;
+      btn.firstChild.textContent=on?'♥ ':'♡ ';
+      showToast(on?'已点赞，感谢你的支持':'已取消点赞');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏书列':'已取消收藏');
+    });
+  });
+
+  // 复制链接
+  document.querySelectorAll('.copy-link').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=location.href.split('#')[0]+'#join';
+      var done=function(){showToast('招募链接已复制到剪贴板');};
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done,function(){fallback();});
+      }else{fallback();}
+      function fallback(){
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  // 书库搜索与标签筛选
+  var searchInput=document.getElementById('searchInput');
+  var tagBtns=Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#articleGrid .article-card'));
+  var grid=document.getElementById('articleGrid');
+  var emptyNote=document.createElement('div');
+  emptyNote.className='empty-note';
+  emptyNote.textContent='没有找到匹配的作品，换个关键词试试，或点击“全部”查看书库。';
+  var currentTag='all';
+
+  function filterCards(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tagOk=currentTag==='all'||card.dataset.tag===currentTag;
+      var text=(card.querySelector('h3').textContent+' '+card.querySelector('.desc').textContent+' '+(card.dataset.keywords||'')).toLowerCase();
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      var show=tagOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    if(visible===0){
+      if(!emptyNote.parentNode)grid.appendChild(emptyNote);
+    }else if(emptyNote.parentNode){
+      emptyNote.parentNode.removeChild(emptyNote);
+    }
+  }
+
+  searchInput.addEventListener('input',filterCards);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tagBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      currentTag=btn.dataset.tag;
+      filterCards();
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?a.scrollHeight+'px':'0px';
+    });
+  });
+
+  // 弹窗
+  function openModal(id){
+    var m=document.getElementById(id);
+    m.classList.add('show');
+    var f=m.querySelector('input,textarea,button');
+    if(f)f.focus();
+  }
+  function closeModal(id){
+    document.getElementById(id).classList.remove('show');
+  }
+  document.getElementById('openSubmit').addEventListener('click',function(){openModal('submitModal');});
+  document.getElementById('openReport').addEventListener('click',function(){openModal('reportModal');});
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click',function(){closeModal(btn.dataset.close);});
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click',function(e){
+      if(e.target===mask)mask.classList.remove('show');
+    });
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){
+      document.querySelectorAll('.modal-mask.show').forEach(function(m){m.classList.remove('show');});
+    }
+  });
+
+  document.getElementById('submitConfirm').addEventListener('click',function(){
+    var t=document.getElementById('subTitle').value.trim();
+    if(!t){showToast('请先填写作品标题');document.getElementById('subTitle').focus();return;}
+    closeModal('submitModal');
+    document.getElementById('subTitle').value='';
+    document.getElementById('subBody').value='';
+    showToast('投稿已提交，编辑将在四十八小时内回复');
+  });
+
+  document.getElementById('reportConfirm').addEventListener('click',function(){
+    var v=document.getElementById('reportText').value.trim();
+    if(!v){showToast('请填写问题描述后再提交');document.getElementById('reportText').focus();return;}
+    closeModal('reportModal');
+    document.getElementById('reportText').value='';
+    showToast('反馈已收到，我们会在四十八小时内处理');
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>480);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+      </html>
